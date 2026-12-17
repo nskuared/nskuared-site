@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>nskuared</title>
+<meta name="robots" content="noindex">
+<script>
+  // ── QR destination ───────────────────────────────────────────────
+  // Put a full link between the quotes to send everyone who scans the
+  // QR code straight there, e.g. "https://forms.gle/abc123".
+  // Leave it empty ("") to show the page below instead.
+  const DESTINATION = "";
+  // ──────────────────────────────────────────────────────────────────
+  if (DESTINATION) {
+    const q = location.search; // keeps tags like ?src=flyer
+    location.replace(DESTINATION + (q && !DESTINATION.includes('?') ? q : ''));
+  }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&display=swap">
+<style>
+body{margin:0;background:#0E0F12}
+.nskqr{min-height:100vh;box-sizing:border-box;background:#0E0F12;color:#F2F1EC;font-family:Inter,system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;padding:48px 24px;text-align:center}
+.nskqr .mark{width:64px;height:64px;border:2px solid #C8F169;display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:28px;color:#C8F169}
+.nskqr h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(32px,6vw,52px);line-height:1.1;letter-spacing:-.02em;margin:0}
+.nskqr p{margin:0;font-size:18px;line-height:1.6;color:#C9C8C1;max-width:480px}
+.nskqr a.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;background:#C8F169;color:#0E0F12;font-weight:500;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="nskqr">
+<span class="mark" aria-hidden="true">n²</span>
+<h1>Something's on its way.</h1>
+<p>This link isn't set up yet. In the meantime, see what nskuared does.</p>
+<a class="btn" href="/">Visit nskuared</a>
+</div>
+</body>
+</html>
